@@ -6,6 +6,8 @@
 
 😎 Software Engineer from Novi Sad, Serbia | Building systems that matter
 
+💼 Team Lead @ [Codolis](https://codolis.com) &nbsp;·&nbsp; ⚛️ Ex-CERN Summer Student (ALICE) &nbsp;·&nbsp; 🚀 Founder @ [intrasi.si](https://intrasi.si)
+
 🌍 Fluent in English and Greek, semi-fluent in German, and native in South Slavic languages.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marko-sladojevic-378485174/)
