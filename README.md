@@ -152,6 +152,4 @@ A physics-grounded, agent-driven **digital twin** for HP Metal Jet S100 3D print
 
 There are **two groups of sloths** in the world—two-toed and three-toed—differentiated by their front claws. Six species exist across Central and South America, with some critically endangered. 
 
-The slowest revolution is often the most powerful. Stay tuned. 
-
-### 🤫 Something BIG is coming... soon... 🦥✨
+The slowest revolution is often the most powerful.
